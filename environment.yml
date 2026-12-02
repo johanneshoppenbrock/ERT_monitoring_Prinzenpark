@@ -1,0 +1,16 @@
+name: ert-prinzenpark
+channels:
+  - gimli
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pygimli=1.5.5
+  - numpy=1.26
+  - scipy=1.14
+  - pandas=2.2
+  - matplotlib=3.8
+  - h5py
+  - networkx
+  - cloudpickle
+  - psutil
+  - jupyterlab
